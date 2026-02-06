@@ -1,0 +1,7 @@
+[INFO] Key 'key1' created at 2026-02-07T01:14:07.415012.
+[INFO] Key 'key1' accessed by user at 2026-02-07T01:14:07.573353
+[INFO] Key 'key1' rotated. Old key archived as 'key1_v1'.
+[INFO] Key 'key1' accessed by user at 2026-02-07T01:14:07.628947
+[INFO] Key '<alias>' created at 2026-02-07T01:15:48.171475.
+[INFO] Key '<alias>' accessed by user at 2026-02-07T01:16:08.844349
+[INFO] Key '<alias>' rotated. Old key archived as '<alias>_v1'.
